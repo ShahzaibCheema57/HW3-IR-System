@@ -1,0 +1,17 @@
+DOWNLOAD KAGGLE DATASET
+========================
+
+You need to download the news articles dataset from Kaggle and place it here.
+
+STEPS:
+1. Go to: https://www.kaggle.com/datasets/asad1m9a9h6mood/news-articles
+2. Click "Download" button (requires Kaggle account)
+3. You'll get a CSV file (e.g., articles.csv)
+4. Place the CSV file in THIS folder
+
+EXPECTED FILE LOCATION:
+e:\Information Retrival\Assignment-3\data\news_articles\articles.csv
+
+After placing the file, you can delete this PLACE_DATASET_HERE.txt file.
+
+Then run: python main.py
